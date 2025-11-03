@@ -1,0 +1,92 @@
+{
+    "BuildID": "711518ee-e77f-489e-a622-b4d34a79ae01",
+    "Command": "project:build",
+    "ProjectID": "76dfe4cc6640056449c4e982c729e107",
+    "ProjectStateHash": "d5defac80581fade50aa5cdcd873b009575df4385a0e48a4457628066c8f8267",
+    "StageCompletedAt": 2,
+    "EarliestFatalError": 0,
+    "StartTime": 1762161232239,
+    "EndTime": 1762161235732,
+    "PlaygroundUserID": 29041,
+    "OperatingSystem": "win32",
+    "TargetPlatform": "develop",
+    "UnityVersion": "2022.3.62f3",
+    "LunaVersion": "6.4.0",
+    "LogCount": 3,
+    "Logs": [
+        {
+            "LogID": "e71d0b39-e8e8-45be-911f-ce6e4c3c5efe",
+            "Timestamp": 1762161235023,
+            "Stage": 1,
+            "Severity": 1,
+            "ErrorType": 0,
+            "ErrorCode": "LP1025",
+            "Description": "ExportCollectionException: AnimationClipsCollection",
+            "Details": [
+                "Exception: ExportCollectionException\nAnimationClipsCollection\nName: IdleAnim ( Path: Assets/Animations/IdleAnim.anim )\nAsset couldn't be serialized!",
+                "Caused by: Luna.Unity.EditorScripts.ProjectDiagnostics.MecanimSerializationException\nMecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Caused by: System.NullReferenceException\nObject reference not set to an instance of an object"
+            ],
+            "DescriptionValues": [
+                "AnimationClipsCollection\nName: IdleAnim ( Path: Assets/Animations/IdleAnim.anim )\nAsset couldn't be serialized!",
+                "Mecanim (Avatar) serialization error! Unfortunately we can't serialize given asset. Probably mecanim (Avatar) serialization doesn't support current Unity version. Please exclude this asset or use compatible Unity version.",
+                "Object reference not set to an instance of an object"
+            ],
+            "DetailsValues": [
+                "IdleAnim",
+                "Assets/Animations/IdleAnim.anim"
+            ],
+            "LogCount": 1,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 0
+        },
+        {
+            "LogID": "9420521d-ad7c-49ba-9e39-f277a46cdb1d",
+            "Timestamp": 1762161235024,
+            "Stage": 1,
+            "Severity": 0,
+            "ErrorType": 3,
+            "ErrorCode": "LP1002",
+            "Description": "Repeat wrap mode used on a texture with non power-of-two dimensions, this might not be rendered correctly.",
+            "Details": [
+                "Repeat wrap mode used on 'LiberationSans SDF Atlas' texture at 'Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with non power-of-two dimensions, this might not be rendered correctly."
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [
+                "LiberationSans SDF Atlas",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset"
+            ],
+            "LogCount": 1,
+            "FilePath": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 1
+        },
+        {
+            "LogID": "139ba043-1f2f-4480-91cd-ad7d92050bcc",
+            "Timestamp": 1762161235024,
+            "Stage": 1,
+            "Severity": 0,
+            "ErrorType": 2,
+            "ErrorCode": "LP1010",
+            "Description": "Looks like a collider was scaled, this might affect performance.",
+            "Details": [
+                "Coin",
+                "UnlockArea",
+                "UnlockBoard"
+            ],
+            "DescriptionValues": [],
+            "DetailsValues": [],
+            "LogCount": 3,
+            "FilePath": "",
+            "LinePosition": 0,
+            "ClassName": "",
+            "MemberName": "",
+            "Order": 2
+        }
+    ]
+}

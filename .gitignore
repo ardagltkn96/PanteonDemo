@@ -1,0 +1,40 @@
+cat > .gitignore << 'EOF'
+# ---- Unity essentials ----
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Oo]bj/
+UserSettings/
+# Rider/VS/VSCode
+.vs/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+# Crash/Reports
+*.stackdump
+# Cache & Packages
+[Aa]ssets/AssetStoreTools*
+[Aa]ssetBundles/
+# Ignore meta-only if missing asset (keep .meta files!)
+# Do NOT ignore: Assets/**.meta, ProjectSettings/**, Packages/**
+# Lightmaps/gi cache
+[Ll]ibrary/ShaderCache/
+# Logs
+*.log
+# OS junk
+.DS_Store
+Thumbs.db
+EOF

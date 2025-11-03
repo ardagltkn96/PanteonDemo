@@ -1,0 +1,161 @@
+{
+  "ignores": [],
+  "groups": [
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Camera/CameraAspectLocker.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Camera/FollowCamera.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Camera/FollowCameraOffsetTuner.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/GameManager.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Paint/BoardPainter.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Paint/PaintPaletteUI.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Paint/PaintUnlockArea.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_PaintUnlock.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/ScenarioStepZone.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/ScenarioDirector.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/ScenarioBootstrap.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepArrowPointer.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_Delivery.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/DeliveryZone.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/LuggageDropZone.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Player/LuggageDeliveryController.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Player/PlayerController.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_LiftToTruck.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/LuggageLiftSequencer.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/LuggageElevatorDevice.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/LuggageTruckTarget.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/LuggageJump.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/TruckMover.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_RideEscalator.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/EscalatorController.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Passenger/PassengerManager.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_Handoff.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/HandOffZone.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_PassengersToPlane.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/PlaneMover.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/CoinSlotRack.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Passenger/PassengerController.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Passenger/NavMeshSafe.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Player/LuggageStacker.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/UnlockAreaAutoFill.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Core/StepHook_UnlockAutoFill.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/TruckCargoBin.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Effects/DustTrailFX.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Player/PlayerAnimatorController.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/UI/SimpleJoystick.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/UI/StepVisual_ColorOnActive.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/UI/StepVisual_FillOnActive.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/UI/UI_Money.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/World/Coin.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/Effects/AutoParticleMaterial.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/Scripts/PlayWorks/PlayWorksAnimatorShim.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/Benchmark01_UGUI.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/Benchmark01.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/Benchmark02.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TextMeshProFloatingText.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TextMeshSpawner.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/Benchmark03.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/Benchmark04.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/CameraController.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/ChatController.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/DropdownSample.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/EnvMapAnimator.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/ObjectSpin.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/ShaderPropAnimator.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/SimpleScript.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/SkewTextExample.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TeleType.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TextConsoleSimulator.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_DigitValidator.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_ExampleScript_01.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_FrameRateCounter.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_PhoneNumberValidator.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_TextEventCheck.cs",
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_TextEventHandler.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_TextInfoDebugTool.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_TextSelector_A.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_TextSelector_B.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMP_UiFrameRateCounter.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/TMPro_InstructionOverlay.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/VertexColorCycler.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/VertexJitter.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/VertexShakeA.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/VertexShakeB.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/VertexZoom.cs"
+    ],
+    [
+      "C:/WorkSpace/PanteonDemo/LunaTemp/stage3/processed-scripts/Assets/TextMesh Pro/Examples \u0026 Extras/Scripts/WarpTextExample.cs"
+    ],
+    [
+      "C:/Users/User/Downloads/6.4.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "C:/Users/User/Downloads/6.4.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ]
+  ]
+}
